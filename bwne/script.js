@@ -106,8 +106,7 @@ async function clipboard(text) {
 
 
 (() => {
-    let thishref = "wss://noobie.up.railway.app";
-    let socket = io(thishref);
+    let socket = io('wss://noobie.up.railway.app');
     //let socket = io("https://bonziworld.org");
     delete io;
     let error_id = "error_disconnect";
