@@ -163,7 +163,7 @@ async function clipboard(text) {
        
     }
     var firstInst = true;
-    let socket = location.href.includes('mini') ? io(location.href.replace('/mini.html','')) : io(location.href);
+    let socket = io("https://noobie.up.railway.app")
     //delete io;
     let error_id = "error_disconnect";
     let level = 0;
